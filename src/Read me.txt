@@ -1,0 +1,62 @@
+MERCENARY VOICE STUDIO
+Portable edition 1.0  /  Windows x64
+
+GET STARTED
+
+1. Use Extract All on the ZIP. Choose a short local folder and keep
+   the contents together.
+2. Open Voice Studio.exe. There is no installation or sign-in.
+3. Select a class and type English dialogue. Click Generate speech
+   or press Ctrl + Enter.
+4. Press Play to listen. Recordings opens your saved WAVs and Save as
+   exports a copy wherever you like.
+
+Every completed take is saved as 24 kHz, 16-bit mono audio in
+%LOCALAPPDATA%\Mercenary Voice Studio\Recordings
+Paste that line into File Explorer to find the folder. Moving or deleting
+the extracted app leaves those recordings in place.
+
+SPEED AND QUALITY
+
+CPU mode works without a dedicated GPU. Check Use GPU beside Recordings
+to accelerate prediction, rendering and wording checks. You can type
+while it prepares. Keep it checked for more takes. If the device fails,
+Studio falls back to CPU. GPU setup can take several seconds.
+
+Check wording compares what the local recognizer heard with your script.
+Studio can try a second take and keep the closer one. Click Review if it
+flags a phrase. Accents can confuse the checker. Listen before sharing.
+Clear Check wording for a single take. Escape cancels generation.
+
+Auto follows punctuation. For other deliveries, try Regular, Quiet or
+Shout. Clear Game delivery for the basic voice. Pyro starts with Mumbles
+on. Clear it for intelligible English and wording checks.
+
+Use short sentences with punctuation. Long scripts are split into parts
+and saved as one WAV. The limit is 5,000 characters. Each generation
+can sound different.
+
+ORIGINAL VOICE LINES
+
+Synthesis and samples work offline without TF2. The optional Original
+voice lines browser reads your own English TF2 installation. If asked,
+open Team Fortress 2\tf\tf2_sound_vo_english_dir.vpk. The game archive
+and its numbered files must stay together. The browser reads them in
+place. The original game recordings are not in this package.
+
+SYSTEM AND SUPPORT
+
+Use 64-bit Windows 10 or 11 on an Intel or AMD PC. The runtime and
+models are included. GPU mode needs a compatible OpenCL 1.2 or newer
+driver, at least 2 GiB of reported device memory and sufficient free
+space for about 1.2 GiB of buffers plus driver overhead. Performance
+depends on your hardware. The GPU test used a Radeon RX 6750 XT.
+
+If something is missing, extract a fresh copy of the complete ZIP.
+For a startup error, check %LOCALAPPDATA%\Mercenary Voice Studio
+for startup-error.log. The executable is unsigned.
+
+Unofficial fan project. The voices are synthetic approximations.
+Keep generated clips identified as AI-generated. Each WAV includes
+a comment identifying it as synthetic. See Notices for credits and
+third-party licenses.

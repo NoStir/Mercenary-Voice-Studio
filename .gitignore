@@ -1,0 +1,26 @@
+/.cache/
+/dist/
+/build/
+/.vs/
+/.vscode/
+/.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+*.partial
+*.obj
+*.res
+*.exe
+*.dll
+*.pyd
+*.whl
+*.onnx_data
+*.vpk
+*.mp3
+*.wav
+!/src/Samples/*.wav
+.env*
+Recordings/
+Generated/
+Voice Lines/

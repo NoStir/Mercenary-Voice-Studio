@@ -1,0 +1,12 @@
+* -text
+*.npz binary -delta
+*.npy binary
+*.onnx binary
+*.ico binary
+*.wav binary
+*.gz binary
+*.xz binary
+*.onnx linguist-generated
+build-support/*.json linguist-generated
+src/Studio/*.json linguist-generated
+src/Notices/** linguist-vendored

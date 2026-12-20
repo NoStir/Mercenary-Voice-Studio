@@ -1,0 +1,33 @@
+Mercenary Voice Studio 1.0  |  Unofficial fan project
+
+Team Fortress 2 and its characters are associated with Valve. This is
+an independent tool. No endorsement by Valve or the performers is implied.
+The nine profiles were fitted locally using English class recordings.
+The previews are synthetic. No original game audio files are supplied.
+Third-party licenses cover their respective components. They do not
+grant permission to use someone else's identity, likeness or trademarks.
+
+Speech model
+Resemble AI Chatterbox Turbo ONNX, MIT. The local model has modified
+graphs for language adaptation, separate acoustic rendering and GPU use.
+https://huggingface.co/ResembleAI/chatterbox-turbo-ONNX/tree/d21799bd0354adb85e348b8a0442a8405110a2cf
+
+Wording model
+OpenAI Whisper Base English, MIT. Includes a split encoder for GPU use.
+https://huggingface.co/onnx-community/whisper-base.en/tree/51eefc0af78b103839eda9e7e4f4186acc6517fe
+
+Runtime
+CPython 3.14.5 x64, Tcl and Tk 8.6.15, Microsoft Visual C++ runtime
+libraries (copyright Microsoft Corporation), OpenSSL 3.0.20, NumPy
+2.4.6 with OpenBLAS, Pillow 12.3.0, ONNX Runtime 1.32.0, Tokenizers
+1.0.0, FlatBuffers 26.12.11, packaging 26.2, protobuf 6.33.6,
+SoundFile 0.13.1, libsndfile 1.2.2, CFFI 2.0.0, pycparser 3.0,
+and Python-SoXR 1.1.0. License texts and notices accompany this file.
+
+Python-SoXR and libsndfile are distributed under the LGPL.
+Their modules are separate files in Studio/runtime and may be replaced
+with compatible builds. Source archives are included in Notices/sources.
+The applicable license terms permit modification and debugging of
+modifications. Retain the notices and sources with distributed copies.
+https://pypi.org/project/soxr/1.1.0/
+https://github.com/libsndfile/libsndfile/releases/tag/1.2.2
