@@ -1,31 +1,35 @@
 # ACTIVE WORKLIST
 
 ## Current Active Task
-Prepare the public Windows source distribution for version 1.0.0.
+Maintain the Windows x64 source build. The first binary release is pending.
 
 ## Current Status
-The source tree is being assembled from the verified portable build.
+The application builds from a checkout and the pinned upstream dependencies. The nine fitted profiles and synthetic previews are included. No previous release is needed.
 
 ## Completed Tasks
 - [x] Portable Windows app with nine classes, optional GPU and CPU fallback.
+- [x] Added a standalone builder, scoped dependency manifests, source build guide and design notes. Verified the pinned downloads with a mix of fresh and cached inputs. A clean local clone built offline using the cache.
 
 ## In Progress Tasks
-- [ ] Make the app buildable from a clean checkout.
+No active implementation changes.
 
 ## Pending Tasks
-- [ ] Publish the Windows release asset separately.
+- [ ] The maintainer can attach the tested Windows ZIP separately using the release checklist in BUILDING.md.
 
 ## Deferred Tasks
 - [ ] Additional GPU vendors require separate hardware.
+- [ ] Training scripts and training data are outside the app build. Revisit if the project expands to retraining.
 
 ## Bugs / Issues Found
 - Word checking can miss words or flag accents.
+- The native launcher is unsigned. The private runtime depends on the developer's Python and VC toolchain versions.
 
 ## Design / Implementation Notes
-Keep original game files, local recordings, toolchains and the distribution ZIP out of Git.
+See DESIGN.md. Keep original game files, local recordings, toolchains and the distribution ZIP out of Git.
 
 ## Testing Notes
-- Clean checkout build pending.
+- Cache tests rejected missing and corrupt files. The clean build passed CPU diagnostics, all nine profiles, speech, wording and WAV export. Application code and voice assets matched the reference portable build.
+- The reference portable ZIP passed both CPU and GPU diagnostics on a Radeon RX 6750 XT and a simulated GPU failure. Other PCs and the source builder's optional ZIP command still need verification.
 
 ## Resume Instructions
-Start with README.md and the build guide.
+Start with BUILDING.md. Check changes to build-support against the actual files in the output. Use a new output folder for each validation.
